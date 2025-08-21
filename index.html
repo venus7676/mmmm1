@@ -1,0 +1,322 @@
+<html lang="ar"><head><base href="https://raw.githubusercontent.com/AnteroTeobaldo/BCodeProyectos/main/Detalle_13_bcode/index.html">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لرنسه </title>
+    <link rel="stylesheet" href="./css/styles.css">
+<style>@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;500&display=swap');
+
+:root {
+    --rosa-claro: #ffd6e8;
+    --rosa: #ff9bb8;
+    --rosa-profundo: #e75480;
+    --violeta: #c9a0dc;
+    --fondo: #1a0a1a;
+    --borde: rgba(255, 182, 193, 0.2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--fondo);
+    color: var(--rosa-claro);
+    font-family: 'Montserrat', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+    line-height: 1.8;
+}
+
+.carta {
+    max-width: 800px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    position: relative;
+}
+
+.seccion {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 3rem 0;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.seccion.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.titulo {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    color: var(--rosa);
+    margin-bottom: 2rem;
+    position: relative;
+    display: inline-block;
+}
+
+.titulo::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--rosa-profundo), transparent);
+}
+
+.mensaje {
+    font-size: clamp(1.1rem, 3vw, 1.2rem);
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    color: var(--rosa-claro);
+}
+
+.rosas {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 10px;
+    margin: 2rem auto;
+    border: 1px solid var(--borde);
+    box-shadow: 0 10px 30px rgba(231, 84, 128, 0.2);
+    transition: transform 0.5s ease;
+}
+
+.rosas:hover {
+    transform: scale(1.03) rotate(-1deg);
+}
+
+.corazon {
+    font-size: 2.5rem;
+    margin: 1.5rem 0;
+    color: var(--rosa-profundo);
+    animation: latido 1.5s infinite;
+}
+
+@keyframes latido {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.flotantes {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.petalo {
+    position: absolute;
+    font-size: 1.2rem;
+    opacity: 0;
+    animation: caer 8s linear forwards;
+}
+
+@keyframes caer {
+    0% {
+        transform: translateY(-10vh) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.final {
+    background: rgba(255, 182, 193, 0.05);
+    border: 1px solid var(--borde);
+    border-radius: 15px;
+    padding: 3rem;
+    backdrop-filter: blur(5px);
+    margin: 3rem auto;
+    max-width: 600px;
+    box-shadow: 0 10px 30px rgba(231, 84, 128, 0.1);
+}
+
+.firma {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: var(--violeta);
+    margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+    .carta {
+        padding: 3rem 1.5rem;
+    }
+
+    .final {
+        padding: 2rem;
+    }
+}</style></head>
+<body>
+    <div class="carta">
+        <section class="seccion visible">
+            <h1 class="titulo">حبيبتي رنس </h1>
+            <img src="https://bcodestorague.anteroteobaldob.workers.dev/share/anteroteobaldob_gmail_com/GIF/gatito.gif" alt="Rosas para ti" class="rosas">
+            <p class="mensaje">يمكن بالصدك مانلتقي هواي بس باحلامنا هواي التقينا </p>
+            <div class="corazon">❤️</div>
+        </section>
+
+        <section class="seccion visible">
+            <h2 class="titulo">يابعدي وبعد حيلي</h2>
+            <p class="mensaje">هامت بك العين لم تتبع سواك 
+                من علم العين ان القلب يهواك
+            </p>
+            <div class="corazon">❤️</div>
+        </section>
+
+        <section class="seccion visible">
+            <h2 class="titulo">اميرتي</h2>
+            <p class="mensaje">وعلى غيرك جذب ماترهم الروح</p>
+            <div class="corazon">❤️</div>
+        </section>
+        
+        <section class="seccion visible">
+            <div class="final">
+                <h2 class="titulo">كنورتي</h2>
+                <p class="mensaje">واتحدا البعد يجبرني يوم انساك وعمت عين الصدف غيرك تشوفني</p>
+                <div class="corazon">❤️</div>
+                <p class="firma">ستبقى دائما شيء مختلف عن الجميع</p>
+            </div>
+        </section>
+    </div>
+    
+    <div class="flotantes"><div class="petalo" style="left: 57.116vw; color: rgb(201, 160, 220); font-size: 1.49244rem; animation-duration: 6.1219s;">❀</div><div class="petalo" style="left: 64.9714vw; color: rgb(231, 84, 128); font-size: 1.19414rem; animation-duration: 5.98176s;">❀</div><div class="petalo" style="left: 72.7942vw; color: rgb(255, 214, 232); font-size: 1.21695rem; animation-duration: 5.14322s;">❀</div><div class="petalo" style="left: 4.19424vw; color: rgb(255, 155, 184); font-size: 1.01706rem; animation-duration: 6.66168s;">❀</div><div class="petalo" style="left: 27.5062vw; color: rgb(231, 84, 128); font-size: 1.26941rem; animation-duration: 6.20402s;">❀</div><div class="petalo" style="left: 94.3961vw; color: rgb(255, 214, 232); font-size: 1.71133rem; animation-duration: 6.71068s;">❀</div><div class="petalo" style="left: 77.1569vw; color: rgb(255, 155, 184); font-size: 1.58046rem; animation-duration: 6.3499s;">❀</div><div class="petalo" style="left: 32.9959vw; color: rgb(231, 84, 128); font-size: 1.879rem; animation-duration: 7.81614s;">❀</div><div class="petalo" style="left: 11.2983vw; color: rgb(255, 155, 184); font-size: 1.29186rem; animation-duration: 5.47747s;">❀</div><div class="petalo" style="left: 91.7139vw; color: rgb(255, 155, 184); font-size: 1.63969rem; animation-duration: 5.37214s;">❀</div><div class="petalo" style="left: 47.7211vw; color: rgb(255, 214, 232); font-size: 1.84473rem; animation-duration: 7.82408s;">❀</div><div class="petalo" style="left: 58.0742vw; color: rgb(255, 155, 184); font-size: 1.90492rem; animation-duration: 6.67569s;">❀</div><div class="petalo" style="left: 92.405vw; color: rgb(255, 155, 184); font-size: 1.65564rem; animation-duration: 7.66493s;">❀</div><div class="petalo" style="left: 94.8014vw; color: rgb(255, 214, 232); font-size: 1.24463rem; animation-duration: 5.18752s;">❀</div><div class="petalo" style="left: 41.2978vw; color: rgb(201, 160, 220); font-size: 1.76478rem; animation-duration: 6.49286s;">❀</div><div class="petalo" style="left: 67.6327vw; color: rgb(255, 214, 232); font-size: 1.72837rem; animation-duration: 6.54406s;">❀</div></div>
+    
+
+<script type="text/htmlpreview" src="./js/script.js"></script>
+<script>document.addEventListener('DOMContentLoaded', () => {
+    const audioPlayer = new Audio();
+    audioPlayer.src = 'https://bcodestorague.anteroteobaldob.workers.dev/share/anteroteobaldob_gmail_com/AUDIO/those%20eyes%20.mp3';
+    audioPlayer.loop = true;
+    audioPlayer.volume = 0.3;
+    let musicStarted = false;
+
+    const startMusic = () => {
+        if (!musicStarted) {
+            audioPlayer.play().catch(e => console.log(e));
+            musicStarted = true;
+        }
+    };
+
+    window.addEventListener('scroll', () => {
+        startMusic();
+    });
+
+    document.addEventListener('click', () => {
+        startMusic();
+    });
+
+    const createHeart = (x, y) => {
+        const heart = document.createElement('div');
+        heart.innerHTML = '❤️';
+        heart.style.position = 'fixed';
+        heart.style.left = `${x}px`;
+        heart.style.top = `${y}px`;
+        heart.style.fontSize = `${Math.random() * 20 + 15}px`;
+        heart.style.transform = 'translate(-50%, -50%)';
+        heart.style.pointerEvents = 'none';
+        heart.style.zIndex = '9999';
+        heart.style.opacity = '0.9';
+        heart.style.animation = `heart-fly ${Math.random() * 3 + 2}s linear forwards`;
+        
+        document.head.insertAdjacentHTML('beforeend', `
+            <style>
+                @keyframes heart-fly {
+                    0% { transform: translate(-50%, -50%) scale(1); opacity: 0.9; }
+                    100% { transform: translate(-50%, -150%) scale(0.5); opacity: 0; }
+                }
+            </style>
+        `);
+        
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 2000);
+    };
+
+    const createHeartExplosion = (x, y) => {
+        for (let i = 0; i < 15; i++) {
+            setTimeout(() => {
+                const offsetX = (Math.random() - 0.5) * 100;
+                const offsetY = (Math.random() - 0.5) * 100;
+                createHeart(x + offsetX, y + offsetY);
+            }, i * 50);
+        }
+    };
+
+    document.addEventListener('click', (e) => {
+        createHeartExplosion(e.clientX, e.clientY);
+    });
+
+    document.addEventListener('touchstart', (e) => {
+        Array.from(e.touches).forEach(touch => {
+            createHeartExplosion(touch.clientX, touch.clientY);
+        });
+    });
+
+    const secciones = document.querySelectorAll('.seccion');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => entry.isIntersecting && entry.target.classList.add('visible'));
+    }, { threshold: 0.1 });
+
+    secciones.forEach(seccion => observer.observe(seccion));
+
+    function crearPetalos() {
+        const colores = ['#ff9bb8', '#e75480', '#c9a0dc', '#ffd6e8'];
+        const contenedor = document.querySelector('.flotantes');
+        
+        for (let i = 0; i < 12; i++) {
+            setTimeout(() => {
+                const petalo = document.createElement('div');
+                petalo.classList.add('petalo');
+                petalo.innerHTML = '❀';
+                petalo.style.left = `${Math.random() * 100}vw`;
+                petalo.style.color = colores[Math.floor(Math.random() * colores.length)];
+                petalo.style.fontSize = `${Math.random() * 1 + 1}rem`;
+                petalo.style.animationDuration = `${Math.random() * 3 + 5}s`;
+                contenedor.appendChild(petalo);
+                setTimeout(() => petalo.remove(), 8000);
+            }, i * 500);
+        }
+    }
+
+    crearPetalos();
+    setInterval(crearPetalos, 6000);
+
+    document.addEventListener('visibilitychange', () => {
+        if (document.hidden) {
+            audioPlayer.pause();
+        } else if (audioPlayer.paused) {
+            audioPlayer.play();
+        }
+    });
+});</script></body></html>
